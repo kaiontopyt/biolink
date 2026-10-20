@@ -24,7 +24,6 @@ body::before {
   inset: 0;
   background: rgba(0, 0, 0, 0.55);
   backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
   z-index: 0;
 }
 
@@ -84,8 +83,6 @@ body::before {
 .card-wrap {
   perspective: 1000px;
   z-index: 2;
-  border-radius: 25px;
-  overflow: hidden;
 }
 
 .card {
@@ -94,15 +91,11 @@ body::before {
   border-radius: 25px;
   background: rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.1);
   text-align: center;
   position: relative;
   transform-style: preserve-3d;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
-  overflow: hidden;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
 }
 
 .card::before {
