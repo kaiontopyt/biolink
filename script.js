@@ -115,4 +115,4 @@ function count(id, end, speed, suffix = "") {
 
 count("deals", 1000, 20, "+");
 count("vouches", 160, 20, "+");
-count("earnings", 1500, 20, "$+");
+count("earnings", 1500, 20, "$", "+");
