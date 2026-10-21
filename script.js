@@ -97,7 +97,7 @@ function type() {
 type();
 
 /* ===== COUNTERS ===== */
-function count(id, end, speed, suffix = "") {
+function count(id, end, speed, prefix = "", suffix = "") {
   let el = document.getElementById(id);
   if (!el) return;
   let c = 0;
@@ -109,10 +109,10 @@ function count(id, end, speed, suffix = "") {
       c = end;
       clearInterval(t);
     }
-    el.textContent = c + suffix;
+    el.textContent = prefix + c + suffix;
   }, speed);
 }
 
-count("deals", 1000, 20, "+");
-count("vouches", 160, 20, "+");
+count("deals", 1000, 20, "", "+");
+count("vouches", 160, 20, "", "+");
 count("earnings", 1500, 20, "$", "+");
